@@ -1,0 +1,122 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height:100vh;
+    margin: 0;
+    padding: 0;
+     background:url('ccc.jpg');
+     background-size:cover;
+    background-color:linear-gradient(#ff7043,#fce4ec);
+    color: #333;
+}
+.header {
+    text-align: center;
+    background: color #1a1a1a; 
+    color: rgb(195, 34, 34);
+    padding: 2rem 1rem;
+
+}
+.footer {
+  position: fixed;           
+  bottom: 0;
+  left: 0;
+  width: 100%;              
+  background: rgb(189, 87, 87); 
+  color: #ffb6c1;            
+  text-align: center;
+  padding: 10px 0;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  font-family: 'Poppins', sans-serif;
+}
+.section-box{
+  background-color: #fff3b0;
+  border: 1px solid #4a0000;
+  border-radius: 10px;
+  width: 200px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+h1 {
+  font-weight: bold;
+  margin: 10px 0 5px;
+  text-align: center;
+}
+.box {
+  background-color: #fff;
+  width: 330px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 2px 3px 10px rgba(0,0,0,0.1);
+  border: 2px solid #ffc7d3;
+  position: relative;
+  box-align:center;
+}
+.box::before {
+  position: absolute;
+  top: -15px;
+  right: 10px;
+  color: #ffa2b6;
+  font-size: 25px;
+  opacity: 0.4;
+}
+button::after {
+  opacity: 0;
+  transition: 0.4s;
+}
+button:hover::after {
+    opacity: 1
+}
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #f8bbd0;
+  background-color: #fff0f6;
+  font-size: 15px;
+  outline: none;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+input:focus, select:focus {
+  border-color: #f06292;
+  outline: none;
+  box-shadow: 0 0 5px rgba(240,98,146,0.5);
+}
+h2 {
+  text-align: center;
+  color: #e75c8b;
+  margin-bottom: 15px;
+}
+.calc-box {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 320px;
+  margin:40px 0;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #ff80ab, #ff4081);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff4081, #f50057);
+  box-shadow: 0 0 10px rgba(255, 64, 129, 0.5);
+  transform: scale(1.03);
+}
+
